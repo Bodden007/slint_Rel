@@ -1,0 +1,121 @@
+import { Button, VerticalBox } from "std-widgets.slint";
+
+import { SecondWindow } from "second_window.slint";
+export component AppWindow inherits Window 
+{
+
+    callback open_second_window(); 
+
+    GridLayout 
+    {    
+
+        property <int> counter;
+
+        spacing: 5px;
+
+        Row 
+        {
+             Button 
+                {
+                    text: "Нажим меня";
+                    
+                    clicked => 
+                    {
+                        root.open_second_window();
+                    }
+                }
+                Rectangle 
+            {
+                width: 50%;
+                background: #192CFF;
+
+                Text 
+                {
+                    text: "Другое окно";
+                    font-size: 34px;
+                    color: #decece;
+                }
+
+               
+
+                // TouchArea 
+                // {
+                //     clicked => 
+                //     {
+                //         root.open_second_window();
+                //     }
+
+                // }
+            }
+
+            Rectangle 
+            {
+                width: 50%;
+                background: #3AFFD4;
+            }
+        }
+
+                Row 
+        {
+                Rectangle 
+            {
+                width: 50%;
+                background: #19ffd1;
+            }
+
+            Rectangle 
+            {
+                width: 50%;
+                background: #7d88ed;
+            }
+        }
+        Row 
+        {            
+
+            Rectangle 
+            {
+                // row: 0;
+                // col: 0;
+                height: 50%;
+                // width: 25%;
+                rowspan: 2;
+                vertical-stretch: 1;
+                background: red;
+            
+                Text 
+                {
+                    text: "Count" + counter;
+                    font-size: 56px;
+                    color: white;
+                }
+
+                TouchArea {
+                    clicked => {
+                        counter -=1;
+                    }
+                }
+            }
+
+                Rectangle 
+            {
+                row: 0;
+                col: 1;  
+                // width: 75%;
+                horizontal-stretch: 1;
+                vertical-stretch: 1;
+                
+                TouchArea {
+                    clicked => {
+                        counter +=1; 
+                    }
+                }
+            } 
+          
+        }
+
+        
+
+    }
+        
+
+}

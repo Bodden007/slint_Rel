@@ -1,0 +1,12 @@
+cargo:rerun-if-changed=ui/app-window.slint
+cargo:rerun-if-changed=ui/second_window.slint
+cargo:rerun-if-changed=C:\Rust_DEV\slint_Rel\target\debug\build\SLINT_DEFAULT_STYLE.txt
+cargo:rerun-if-changed=C:\Rust_DEV\slint_Rel\ui\second_window.slint
+cargo:rerun-if-changed=C:\Rust_DEV\slint_Rel\ui/app-window.slint
+cargo:rerun-if-env-changed=SLINT_STYLE
+cargo:rerun-if-env-changed=SLINT_FONT_SIZES
+cargo:rerun-if-env-changed=SLINT_SCALE_FACTOR
+cargo:rerun-if-env-changed=SLINT_ASSET_SECTION
+cargo:rerun-if-env-changed=SLINT_EMBED_RESOURCES
+cargo:rerun-if-env-changed=SLINT_EMIT_DEBUG_INFO
+cargo:rustc-env=SLINT_INCLUDE_GENERATED=C:\Rust_DEV\slint_Rel\target\debug\build\slint-rust-template-3f174f0c2b275914\out\app-window.rs

@@ -1,0 +1,10 @@
+C:\Rust_DEV\slint_Rel\target\debug\deps\i_slint_common-de2dcc421d246916.d: C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\lib.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\builtin_structs.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\enums.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\key_codes.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\sharedfontdb.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\README.md
+
+C:\Rust_DEV\slint_Rel\target\debug\deps\libi_slint_common-de2dcc421d246916.rmeta: C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\lib.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\builtin_structs.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\enums.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\key_codes.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\sharedfontdb.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\README.md
+
+C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\lib.rs:
+C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\builtin_structs.rs:
+C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\enums.rs:
+C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\key_codes.rs:
+C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\sharedfontdb.rs:
+C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\i-slint-common-1.12.1\README.md:

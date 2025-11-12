@@ -1,0 +1,39 @@
+import { Button } from "std-widgets.slint";
+export component SecondWindow inherits Window {
+
+     callback notify_visible(); // ✅ безопасное имя для callback-а
+    property <bool> second_window_visible; // 👈 для `set_second_window_visible`
+    callback close();
+
+     in-out property <string> title_text: "Второе окно";
+
+    // проброс значения в заголовок окна
+    title: title_text;
+
+    preferred-width: 300px;
+    preferred-height: 200px;
+        
+    VerticalLayout {
+        spacing: 10px;
+        alignment: center;
+
+        Button 
+        {
+            text: "Закрой окно";
+            clicked => 
+            {
+                root.close();
+            }
+        }
+
+        Text {
+            text: "Второе окно";
+            font-size: 20px;
+        }
+
+        // Button {
+        //     text: "Закрыть";
+        //     clicked => self.hide();
+        // }
+    }
+}
