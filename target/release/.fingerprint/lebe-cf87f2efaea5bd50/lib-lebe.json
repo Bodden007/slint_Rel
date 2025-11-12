@@ -1,1 +1,0 @@
-{"rustc":1842507548689473721,"features":"[]","declared_features":"[]","target":8271899151598880808,"profile":1369601567987815722,"path":15876503481218537874,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release\\.fingerprint\\lebe-cf87f2efaea5bd50\\dep-lib-lebe","checksum":false}}],"rustflags":["-C","link-arg=/STACK:8000000"],"config":2069994364910194474,"compile_kind":0}

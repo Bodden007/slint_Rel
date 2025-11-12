@@ -1,6 +1,0 @@
-C:\Rust_DEV\slint_Rel\target\debug\deps\yoke_derive-895d2fb6a3be1bf9.d: C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-derive-0.8.0\src\lib.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-derive-0.8.0\src\visitor.rs
-
-C:\Rust_DEV\slint_Rel\target\debug\deps\yoke_derive-895d2fb6a3be1bf9.dll: C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-derive-0.8.0\src\lib.rs C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-derive-0.8.0\src\visitor.rs
-
-C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-derive-0.8.0\src\lib.rs:
-C:\Users\h253747\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-derive-0.8.0\src\visitor.rs:

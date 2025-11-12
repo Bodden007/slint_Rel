@@ -1,1 +1,0 @@
-C:\Rust_DEV\slint_Rel\target\release\slint-rust-template.exe: C:\Rust_DEV\slint_Rel\build.rs C:\Rust_DEV\slint_Rel\src\main.rs C:\Rust_DEV\slint_Rel\target\release\build\SLINT_DEFAULT_STYLE.txt C:\Rust_DEV\slint_Rel\ui\app-window.slint C:\Rust_DEV\slint_Rel\ui\second_window.slint
